@@ -60,7 +60,25 @@ The **TradeLink Commercial Control Tower** combines seven reports: Recovery Pipe
 
 ## Retail Outlet 360 LWC
 
-**Source prepared — deployment and UAT pending.** A read-only record-page component that brings outlet KPIs, risk assessment, recovery records, orders, open cases and tasks together. The Apex controller enforces sharing and user-mode field/object access. The existing recovery engine and approval flow are unchanged.
+**Deployed to the development org.** A read-only record-page component that brings outlet KPIs, risk assessment, recovery records, orders, open cases and tasks together. The Apex controller enforces sharing and user-mode field/object access. The existing recovery engine and approval flow are unchanged.
+
+![Retail Outlet 360 in Salesforce — Green Market, Borg El Arab](docs/screenshots/Retail_Outlet_360.webp)
+
+*Actual Salesforce Lightning App Builder preview using synthetic demo records. Open the image for the full-resolution details.*
+
+| Commercial indicator | Live demo value |
+| --- | ---: |
+| Latest completed period | Nov 1–30, 2026 |
+| Sales target | $15,000 |
+| Actual sales | $16,000 |
+| Sales target achievement | 106.7% |
+| Stockout rate | 1% |
+| Completed / planned visits | 8 / 8 |
+| Delivered / ordered units | 1,000 / 1,000 |
+
+This outlet exceeded its sales target. No recovery assessment is visible for the latest period, so the risk and expected recovery amounts are shown as unavailable rather than invented values. Related records are scoped to the outlet and the viewer's access.
+
+**Technical highlights:** record-aware LWC, cacheable Apex, explicit sharing and user-mode SOQL, least-privilege controller permission set, bounded related-record queries, responsive KPI cards, record navigation and manual refresh. The focused Apex validation passed all three tests; full role-based UAT remains pending.
 
 [Component source](force-app/main/default/lwc/retailOutlet360) · [Deployment and verification](docs/Outlet_360_Deployment.md)
 
@@ -70,7 +88,7 @@ The **TradeLink Commercial Control Tower** combines seven reports: Recovery Pipe
 | :---: | :---: | :---: |
 | **213/213 components** | **18/18 deployment tests; standalone summary reported 19/19** | **89%** |
 
-These results precede the new LWC. A fresh deployment validation and tests are required before claiming it works in the org.
+These are the original baseline results. The new Retail Outlet 360 passed its focused deployment dry-run with **3/3 tests passing** and was observed rendering in Lightning App Builder in the development org. A fresh full-org coverage run and role-based UAT remain outstanding.
 
 ## Proposed architecture
 
@@ -78,9 +96,9 @@ These results precede the new LWC. A fresh deployment validation and tests are r
 
 | Implemented baseline | Pending / future |
 | --- | --- |
-| CRM data model, security and synthetic import | Retail Outlet 360 LWC deployment and UAT |
+| CRM data model, security and synthetic import | Retail Outlet 360 role-based UAT and full-org retest |
 | Apex recovery and Flow | Live ERP / SFA / DMS integration |
-| Native reports and commercial dashboard | Production middleware and Data 360 |
+| Native reports, commercial dashboard and Retail Outlet 360 LWC | Production middleware and Data 360 |
 | | Agentforce (optional, not implemented) |
 
 ## Repository

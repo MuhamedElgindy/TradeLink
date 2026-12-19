@@ -1,6 +1,6 @@
 # Retail Outlet 360 | Deployment and verification
 
-**Status:** source added; Salesforce deployment and persona testing are pending. The previous 213-component validation and 89% coverage refer to the original baseline, not these new files.
+**Status:** focused dry-run passed 3/3 tests; component deployed and rendered in the development org. Full persona testing and a new org-wide coverage run remain pending. The previous 213-component validation and 89% coverage refer to the original baseline, not these new files.
 
 The component is read-only. It uses the latest completed outlet performance, the associated recovery assessment, and up to five visible recent recoveries, orders, open cases and open tasks. It does not run the recovery engine or approve records. Financial fields are not added to existing permission sets. Each query uses user mode and the controller uses explicit sharing.
 
