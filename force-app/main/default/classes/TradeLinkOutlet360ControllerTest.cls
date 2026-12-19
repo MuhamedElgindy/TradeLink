@@ -8,7 +8,7 @@ private class TradeLinkOutlet360ControllerTest {
             Active__c = true, Assigned_Sales_Rep__c = UserInfo.getUserId()
         );
         if (!Retail_Outlet__c.Name.getDescribe().isAutoNumber()) {
-            outlet.Name = 'Outlet 360 ' + suffix;
+            outlet.put('Name', 'Outlet 360 ' + suffix);
         }
         insert outlet;
         return outlet;
@@ -24,7 +24,7 @@ private class TradeLinkOutlet360ControllerTest {
             Ordered_Quantity__c = 100, Delivered_Quantity__c = 0, Open_Complaints__c = 10
         );
         if (!Outlet_Performance__c.Name.getDescribe().isAutoNumber()) {
-            performance.Name = 'Outlet 360 ' + suffix;
+            performance.put('Name', 'Outlet 360 ' + suffix);
         }
         insert performance;
         return performance;
