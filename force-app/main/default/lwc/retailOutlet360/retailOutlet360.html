@@ -1,0 +1,67 @@
+<template>
+    <lightning-card title="Retail Outlet 360" icon-name="standard:store">
+        <lightning-button-icon slot="actions" icon-name="utility:refresh" alternative-text="Refresh"
+            title="Refresh" onclick={handleRefresh} disabled={loading}></lightning-button-icon>
+        <div class="shell">
+            <template lwc:if={loading}>
+                <lightning-spinner alternative-text="Loading outlet" size="small"></lightning-spinner>
+            </template>
+            <template lwc:if={error}><div class="notice" role="alert">{errorMessage}</div></template>
+            <template lwc:elseif={data}>
+                <header class="heading">
+                    <div><p class="eyebrow">COMMERCIAL OVERVIEW</p><h2>{outletName}</h2></div>
+                    <span class={riskClass}>{riskLevel}</span>
+                </header>
+                <template lwc:if={unavailable}>
+                    <p class="notice" role="status">Some sections are unavailable with your current access: {unavailable}.</p>
+                </template>
+                <template lwc:if={performance}>
+                    <p class="period">Latest completed period:
+                        <lightning-formatted-date-time value={performance.Period_Start__c} time-zone="UTC"></lightning-formatted-date-time>
+                        –
+                        <lightning-formatted-date-time value={performance.Period_End__c} time-zone="UTC"></lightning-formatted-date-time>
+                    </p>
+                    <div class="metrics">
+                        <div class="metric"><span>Sales target</span><strong><lightning-formatted-number value={salesTarget} format-style="currency" currency-code={currency}></lightning-formatted-number></strong></div>
+                        <div class="metric"><span>Actual sales</span><strong><lightning-formatted-number value={actualSales} format-style="currency" currency-code={currency}></lightning-formatted-number></strong></div>
+                        <div class="metric alert"><span>Assessed revenue at risk</span><strong><template lwc:if={hasRiskAmount}><lightning-formatted-number value={revenueAtRisk} format-style="currency" currency-code={currency}></lightning-formatted-number></template><template lwc:else>—</template></strong></div>
+                        <div class="metric"><span>Expected recovery</span><strong><template lwc:if={hasExpectedRecovery}><lightning-formatted-number value={expectedRecovery} format-style="currency" currency-code={currency}></lightning-formatted-number></template><template lwc:else>—</template></strong></div>
+                    </div>
+                    <template lwc:if={hasAchievement}>
+                        <div class="progress-label"><span>Sales target achievement</span><b><lightning-formatted-number value={achievement} format-style="percent" maximum-fraction-digits="1"></lightning-formatted-number></b></div>
+                        <div class="track" aria-hidden="true"><div class="bar" style={achievementWidth}></div></div>
+                    </template>
+                    <div class="signals">
+                        <div><span>Stockout rate</span><b><lightning-formatted-number value={performance.Stockout_Rate__c} maximum-fraction-digits="1"></lightning-formatted-number>%</b></div>
+                        <div><span>Visits completed / planned</span><b>{performance.Completed_Visits__c} / {performance.Planned_Visits__c}</b></div>
+                        <div><span>Delivered / ordered units</span><b>{performance.Delivered_Quantity__c} / {performance.Ordered_Quantity__c}</b></div>
+                    </div>
+                </template>
+                <template lwc:else><p class="notice">No visible completed performance period.</p></template>
+                <section class="lists">
+                    <article><h3>Recent recovery opportunities <span>Up to 5</span></h3>
+                        <template lwc:if={hasRecoveries}><template for:each={recoveryRows} for:item="row">
+                            <div class="entry" key={row.Id}><button class="link" data-id={row.Id} onclick={openRecord}>{row.Name}</button><p>{row.Recommended_Action_Type__c}</p><small>{row.Risk_Level__c} · {row.Recovery_Status__c}</small></div>
+                        </template></template><template lwc:else><p class="empty">No visible recovery opportunities.</p></template>
+                    </article>
+                    <article><h3>Recent orders <span>Up to 5</span></h3>
+                        <template lwc:if={hasOrders}><template for:each={orderRows} for:item="row">
+                            <div class="entry" key={row.Id}><button class="link" data-id={row.Id} onclick={openRecord}>{row.OrderNumber}</button><p>{row.Status} · {row.Fulfillment_Status__c}</p><small><lightning-formatted-number value={row.TotalAmount} format-style="currency" currency-code={currency}></lightning-formatted-number></small></div>
+                        </template></template><template lwc:else><p class="empty">No visible orders.</p></template>
+                    </article>
+                    <article><h3>Open cases <span>Up to 5</span></h3>
+                        <template lwc:if={hasCases}><template for:each={caseRows} for:item="row">
+                            <div class="entry" key={row.Id}><button class="link" data-id={row.Id} onclick={openRecord}>{row.CaseNumber}</button><p>{row.Subject}</p><small>{row.Priority} · {row.Status}</small></div>
+                        </template></template><template lwc:else><p class="empty">No visible open cases.</p></template>
+                    </article>
+                    <article><h3>Open follow-up tasks <span>Up to 5</span></h3>
+                        <template lwc:if={hasTasks}><template for:each={taskRows} for:item="row">
+                            <div class="entry" key={row.Id}><button class="link" data-id={row.Id} onclick={openRecord}>{row.Subject}</button><p>{row.Status}</p><small><lightning-formatted-date-time value={row.ActivityDate} time-zone="UTC"></lightning-formatted-date-time></small></div>
+                        </template></template><template lwc:else><p class="empty">No visible open tasks linked to this outlet or displayed recoveries.</p></template>
+                    </article>
+                </section>
+                <p class="foot">Amounts reflect the development org currency. Risk comes from existing recovery assessments, not a new calculation.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

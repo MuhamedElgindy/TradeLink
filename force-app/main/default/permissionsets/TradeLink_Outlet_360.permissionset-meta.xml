@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>TradeLinkOutlet360Controller</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Allows access to the read-only Retail Outlet 360 controller. Does not grant object, field, or record access.</description>
+    <label>TradeLink Outlet 360</label>
+</PermissionSet>

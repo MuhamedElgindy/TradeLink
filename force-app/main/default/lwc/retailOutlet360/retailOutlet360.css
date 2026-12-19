@@ -1,0 +1,28 @@
+:host { display:block; }
+.shell {position:relative; padding:1rem; min-height:5rem; color:#16324c;}
+.heading {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid #dbe5ed;}
+.eyebrow {font-size:.7rem;font-weight:700;letter-spacing:.08em;color:#526b83;}
+h2 {font-size:1.4rem;font-weight:700;overflow-wrap:anywhere;}
+.risk {padding:.4rem .8rem;border-radius:1rem;font-size:.8rem;font-weight:700;}
+.risk-alert {background:#fce8e4;color:#9b2525;}
+.risk-neutral {background:#eef3f8;color:#35516a;}
+.period,.foot {font-size:.78rem;color:#526b83;margin:.8rem 0;}
+.metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.65rem;}
+.metric {display:flex;flex-direction:column;gap:.65rem;background:#f4f8fb;border:1px solid #dbe5ed;border-radius:.55rem;padding:.85rem;min-width:0;}
+.metric span,.signals span {font-size:.76rem;color:#526b83;}
+.metric strong {font-size:1.25rem;color:#126b65;overflow-wrap:anywhere;}
+.alert strong {color:#a52a2a;}
+.progress-label {display:flex;justify-content:space-between;margin-top:1rem;font-size:.8rem;gap:.5rem;}
+.track {height:.55rem;border-radius:.5rem;background:#dce7ef;overflow:hidden;margin:.4rem 0 1rem;}
+.bar {height:100%;background:#1677ba;}
+.signals {display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;padding:.75rem;background:#f4f8fb;border-radius:.5rem;}
+.signals div {display:flex;flex-direction:column;gap:.3rem;}
+.lists {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;margin-top:1rem;}
+article {border:1px solid #dbe5ed;border-radius:.55rem;min-width:0;}
+h3 {display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.9rem;font-weight:700;padding:.75rem;background:#f4f8fb;border-radius:.5rem .5rem 0 0;}
+h3 span {font-size:.7rem;font-weight:400;color:#526b83;white-space:nowrap;}
+.entry {padding:.65rem .75rem;border-top:1px solid #e7eef4;overflow-wrap:anywhere;}
+.entry p,.entry small {color:#526b83;font-size:.8rem;}
+.link {background:none;border:0;text-align:left;padding:0;color:#0669a8;font-weight:700;cursor:pointer;text-decoration:underline;overflow-wrap:anywhere;}
+.notice {background:#fff5df;border-left:3px solid #b98322;padding:.7rem;margin:.65rem 0;color:#6c4b12;}
+.empty {padding:.8rem;color:#526b83;font-size:.8rem;}

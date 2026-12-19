@@ -1,169 +1,96 @@
 <div align="center">
 
-# TradeLink
-### FMCG Commercial Control Tower
+<img src="docs/branding/TradeLink_Logo.svg" alt="TradeLink logo — FMCG Commercial Control Tower" width="620"/>
 
 **From fragmented commercial data to actionable revenue recovery.**
 
-Salesforce CRM · Apex · Flow · Custom Metadata · Analytics
+Salesforce CRM · Apex · Flow · Custom Metadata · Native Analytics
 
-[Architecture](#solution-architecture) · [Recovery Engine](#revenue-recovery-engine) · [Roles & Security](#roles--security) · [Validation](#validation) · [Documentation](#documentation)
+[Architecture](#solution-architecture) · [Data Model](#data-model) · [Recovery](#revenue-recovery) · [Security](#roles-and-security) · [LWC](#retail-outlet-360-lwc) · [Validation](#validation)
 
 </div>
 
-| Developer-org validation | Apex coverage | Apex test pass rate | Analytics |
-| :---: | :---: | :---: | :---: |
-| **213/213** components | **89%** org-wide | **100%** | **7 reports + 1 dashboard** |
+## Business challenge
 
-## The challenge
-
-FMCG manufacturers often operate across disconnected ERP, SFA and distributor systems. TradeLink provides a Salesforce proof of concept that connects commercial visibility, sales execution, distributor fulfillment and customer service to an actionable recovery process.
-
-| Business challenge | TradeLink capability |
-| --- | --- |
-| Fragmented performance data | Commercial Control Tower |
-| Underperforming outlets | Explainable risk scoring |
-| Distributor fulfillment gaps | Order and delivery analytics |
-| Missed sales visits and stockouts | Outlet performance monitoring |
-| Disconnected complaints | Customer service visibility |
-
-## Demonstration results
+TradeLink is a Salesforce proof of concept for an FMCG manufacturer selling through distributors, retailers and direct channels. It connects outlet performance, distributor fulfillment, sales execution and customer service, then turns underperformance into actionable recovery opportunities.
 
 | Revenue at risk | Expected recovery | Actual recovered | Recovery opportunities |
 | :---: | :---: | :---: | :---: |
 | **$67,678.27** | **$28.84K** | **$3,000** | **11** |
 
-> Synthetic demo data: 9 Critical and 2 High opportunities; 10 Pending Approval and 1 Recovered. These are not measured client outcomes.
+*Synthetic demo results: 9 Critical, 2 High; 10 Pending Approval and 1 Recovered. Not measured client outcomes.*
 
-## Solution Architecture
+## Solution architecture
 
-![TradeLink solution architecture](docs/diagrams/TradeLink_Solution_Architecture.png)
+![Solution architecture](docs/diagrams/01_Solution_Architecture.svg)
 
-Salesforce is the engagement and recovery layer. ERP remains the system of record for financial and transactional data. External integrations and Data 360 are proposed extensions.
+The deployed prototype uses native Salesforce CRM, configurable Apex and Flow, synthetic CSV imports, reports and dashboards. External systems and middleware are proposed, not connected.
 
-## Data Model
+## Data model
 
-![TradeLink entity relationship diagram](docs/diagrams/TradeLink_Entity_Relationship_Diagram.png)
+![Core Salesforce data model](docs/diagrams/02_Data_Model.svg)
 
-**Standard CRM objects** (Accounts, Contacts, Products, Orders, Cases and Tasks) are extended with Retail Outlet, Outlet Performance and Recovery Opportunity.
+Standard CRM objects are extended by **Retail Outlet**, **Outlet Performance** and **Recovery Opportunity**.
 
-## Revenue Recovery Engine
+![Retail account and outlet example](docs/diagrams/03_Retail_Account_Example.svg)
 
-![TradeLink risk scoring engine](docs/diagrams/TradeLink_Risk_Scoring_Engine.png)
+[Detailed entity relationship diagram](docs/diagrams/TradeLink_Entity_Relationship_Diagram.png)
 
-The configurable Apex engine evaluates six performance factors. High and Critical risks generate eligible recovery opportunities. A unique recovery key prevents duplicates and protects existing decisions.
+## Revenue recovery
 
-![TradeLink revenue recovery workflow](docs/diagrams/TradeLink_Recovery_Workflow.png)
+![Risk scoring engine](docs/diagrams/07_Risk_Scoring.svg)
 
-## Roles & Security
+![Recovery lifecycle](docs/diagrams/04_Recovery_Lifecycle.svg)
 
-```mermaid
-flowchart TD
-    CD["Commercial Director"] --> SM["Sales Manager"]
-    CD --> SVM["Service Manager"]
-    SM --> SR["Sales Representative"]
-    SVM --> SA["Service Agent"]
-    EI["ERP Integration User"]:::integration
-    classDef management fill:#14334c,color:#fff,stroke:#14334c;
-    classDef operation fill:#e5f2ed,color:#145b54,stroke:#16776c;
-    classDef integration fill:#e5effb,color:#17426e,stroke:#2866a0;
-    class CD,SM,SVM management;
-    class SR,SA operation;
-```
+Apex evaluates the latest completed performance. High/Critical risk generates a recovery record; the unique recovery key prevents duplicate generation. An authorized manager approves the intervention, and Flow creates the follow-up task.
 
-*TradeLink business-role hierarchy. The integration user is a separate API identity, not a management role.*
+## Roles and security
 
-| Persona | Intended responsibility |
-| --- | --- |
-| Commercial Director | Executive oversight and commercial analytics |
-| Sales Manager | Team performance and authorized recovery approval |
-| Sales Representative | Assigned outlets, visits and follow-up tasks |
-| Service Manager / Agent | Service operations and case visibility |
-| ERP Integration User | Scoped API access for data imports |
+![Role hierarchy](docs/diagrams/05_Role_Hierarchy.svg)
 
-![TradeLink security architecture and permission model](docs/diagrams/TradeLink_Security_Architecture.png)
+![Security layers](docs/diagrams/06_Security_Model.svg)
 
-Private sharing, permission sets, field access and a custom approval permission work together. The dynamic dashboard runs in viewer context. Some personas were configured but not provisioned with additional full-license users in the prototype.
+Sales managers review team results and authorize recovery; sales representatives manage assigned outlets and follow-ups. Private sharing, field-level access, permission sets and approval validation protect the workflow. Some personas were configured without additional full-license users.
 
-## Analytics
+## Commercial analytics
 
-**TradeLink Commercial Control Tower** contains seven source reports:
+The **TradeLink Commercial Control Tower** combines seven reports: Recovery Pipeline, Revenue Recovery, Outlet Sales Performance, Distributor Fulfillment, Stockout Analysis, Sales Visit Compliance and Customer Service Performance.
 
-| Commercial performance | Operational execution |
-| --- | --- |
-| Recovery Pipeline | Distributor Fulfillment |
-| Revenue Recovery | Stockout Analysis |
-| Outlet Sales Performance | Sales Visit Compliance |
-| | Customer Service Performance |
+[Dashboard metadata](force-app/main/default/dashboards/TradeLink_Executive_Dashboards/JXcXrdOmOxQwmCpmGyiTZaMPpXtxGJ.dashboard-meta.xml) · [Report metadata](force-app/main/default/reports/TradeLinkCommercialAnalytics)
 
-[Dashboard metadata](force-app/main/default/dashboards/TradeLink_Executive_Dashboards/JXcXrdOmOxQwmCpmGyiTZaMPpXtxGJ.dashboard-meta.xml) · [Reports](force-app/main/default/reports/TradeLinkCommercialAnalytics)
+## Retail Outlet 360 LWC
+
+**Source prepared — deployment and UAT pending.** A read-only record-page component that brings outlet KPIs, risk assessment, recovery records, orders, open cases and tasks together. The Apex controller enforces sharing and user-mode field/object access. The existing recovery engine and approval flow are unchanged.
+
+[Component source](force-app/main/default/lwc/retailOutlet360) · [Deployment and verification](docs/Outlet_360_Deployment.md)
 
 ## Validation
 
-**Final development-org dry run:** 213/213 components validated; 18/18 deployment tests passed. A subsequent standalone Apex run reported 19 tests, 100% pass rate and 89% org-wide coverage.
+| Baseline developer-org dry run | Apex tests | Org-wide coverage |
+| :---: | :---: | :---: |
+| **213/213 components** | **18/18 deployment tests; standalone summary reported 19/19** | **89%** |
 
-| Apex class | Coverage |
-| --- | ---: |
-| TradeLinkRiskScoringService | 94% |
-| TradeLinkRecoveryService | 82% |
-| TradeLinkRecoveryBatch | 100% |
-| TradeLinkRecoveryScheduler | 100% |
+These results precede the new LWC. A fresh deployment validation and tests are required before claiming it works in the org.
 
-## Technical Decisions
+## Proposed architecture
 
-| Technology | Why |
+![Future integration](docs/diagrams/08_Future_Integration.svg)
+
+| Implemented baseline | Pending / future |
 | --- | --- |
-| Standard CRM + custom objects | Reuse platform capabilities and model the FMCG domain |
-| Apex + Batch + Scheduler | Bulk-safe, configurable periodic scoring |
-| Flow | Post-approval follow-up automation |
-| Custom Metadata | Configurable weights, thresholds and recovery assumptions |
-| External IDs | Repeatable imports and duplicate prevention |
-| Native reports and dashboards | Role-aware visibility without custom dashboard code |
+| CRM data model, security and synthetic import | Retail Outlet 360 LWC deployment and UAT |
+| Apex recovery and Flow | Live ERP / SFA / DMS integration |
+| Native reports and commercial dashboard | Production middleware and Data 360 |
+| | Agentforce (optional, not implemented) |
 
-## Implemented vs. Roadmap
-
-| Implemented PoC | Proposed extensions |
-| --- | --- |
-| CRM data model and security | Live ERP / SFA / DMS integration |
-| Apex scoring and recovery workflow | Middleware and production reconciliation |
-| Synthetic data imports | Data 360 harmonization |
-| Native reports and dashboard | Agentforce visit-preparation assistant |
-
-<details>
-<summary>Integration and future architecture diagrams</summary>
-
-![TradeLink detailed integration design](docs/diagrams/TradeLink_Detailed_Integration.png)
-
-![TradeLink Data 360 architecture](docs/diagrams/TradeLink_Data_360_Architecture.png)
-
-![TradeLink implementation roadmap](docs/diagrams/TradeLink_Implementation_Roadmap.png)
-
-</details>
-
-## Project Structure
+## Repository
 
 ```text
-TradeLink/
-├── force-app/main/default/   # Salesforce metadata & Apex
-├── data/seed/                # Pilot demo records
-├── data/analytics/           # Expanded demo dataset & import
-├── docs/                     # Architecture, diagrams, security
-├── config/
-├── scripts/
-└── sfdx-project.json
+force-app/main/default/  Salesforce metadata, Apex and LWC source
+data/seed/               Synthetic pilot dataset
+data/analytics/          Expanded analytics dataset
+docs/                    Diagrams, design and deployment documentation
 ```
-
-### Getting started
-
-```powershell
-git clone https://github.com/MuhamedElgindy/TradeLink.git
-cd TradeLink
-sf apex run test --test-level RunLocalTests --target-org TalinDev --wait 20 --code-coverage
-```
-
-Use your own authenticated developer-org alias. Review metadata dependencies, picklists, user assignments and dashboard ownership before deploying to a new org. Preview data imports before executing. A clean-org deployment is not certified.
-
-## Documentation
 
 [Solution Design](docs/architecture/Solution_Design.md) · [Architecture Decisions](docs/architecture/ADR.md) · [Security Model](docs/security/Security_Model.md) · [All Diagrams](docs/diagrams)
 
