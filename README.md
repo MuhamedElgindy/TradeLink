@@ -96,6 +96,6 @@ docs/                    Diagrams, design and deployment documentation
 
 ---
 
-**Mohamed Elgindy** · Salesforce Developer | Software Engineer
+**Mohamed Elgindy** · Senior Salesforce Developer
 
 [GitHub Profile](https://github.com/MuhamedElgindy)
