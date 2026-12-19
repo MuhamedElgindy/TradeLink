@@ -1,0 +1,7 @@
+External_Case_ID__c,AccountKey,ContactKey,OutletKey,OrderKey,DistributorKey,Subject,Description,Type,Origin,Status,Priority
+CASE-001,RET-001,CON-001,OUT-001,ORD-001,DIST-002,TradeLink delivery follow-up 1,Synthetic pilot complaint,Stock Shortage,Phone,New,High
+CASE-002,RET-001,CON-002,OUT-002,ORD-002,DIST-002,TradeLink delivery follow-up 2,Synthetic pilot complaint,Stock Shortage,Phone,New,High
+CASE-003,RET-002,CON-003,OUT-003,ORD-003,DIST-003,TradeLink delivery follow-up 3,Synthetic pilot complaint,Stock Shortage,Phone,New,High
+CASE-004,RET-002,CON-004,OUT-004,ORD-004,DIST-003,TradeLink delivery follow-up 4,Synthetic pilot complaint,Stock Shortage,Phone,New,High
+CASE-005,RET-003,CON-005,OUT-005,ORD-005,DIST-001,TradeLink delivery follow-up 5,Synthetic pilot complaint,Delivery Delay,Phone,New,Medium
+CASE-006,RET-003,CON-006,OUT-006,ORD-006,DIST-001,TradeLink delivery follow-up 6,Synthetic pilot complaint,Delivery Delay,Phone,New,Medium

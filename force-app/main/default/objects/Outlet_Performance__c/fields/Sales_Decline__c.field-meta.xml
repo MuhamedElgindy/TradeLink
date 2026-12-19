@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Decline__c</fullName>
+    <formula>IF(
+    OR(
+        ISBLANK(Previous_Period_Sales__c),
+        ISBLANK(Actual_Sales__c),
+        Previous_Period_Sales__c &lt;= 0
+    ),
+    NULL,
+    (Previous_Period_Sales__c - Actual_Sales__c)
+    / Previous_Period_Sales__c
+)</formula>
+    <label>Sales Decline</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

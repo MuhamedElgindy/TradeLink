@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Recovery_Probability</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Recovery_Probability__c)),
+    OR(
+        Recovery_Probability__c &lt; 0,
+        Recovery_Probability__c &gt; 1
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Recovery_Probability__c</errorDisplayField>
+    <errorMessage>Recovery Probability must be between 0% and 100%.</errorMessage>
+</ValidationRule>

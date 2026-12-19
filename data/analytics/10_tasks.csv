@@ -1,0 +1,433 @@
+Subject,OutletKey,ContactKey,ActivityDate,Status,Priority,Action_Type__c,Action_Source__c,Description,OwnerKey
+TradeLink Analytics - Outlet Visit 001-2026-06-1,TLX-OUT-001,TLX-CON-001,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-06-2,TLX-OUT-001,TLX-CON-001,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-06-3,TLX-OUT-001,TLX-CON-001,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-07-1,TLX-OUT-001,TLX-CON-001,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-07-2,TLX-OUT-001,TLX-CON-001,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-07-3,TLX-OUT-001,TLX-CON-001,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-08-1,TLX-OUT-001,TLX-CON-001,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-08-2,TLX-OUT-001,TLX-CON-001,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-08-3,TLX-OUT-001,TLX-CON-001,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-09-1,TLX-OUT-001,TLX-CON-001,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-09-2,TLX-OUT-001,TLX-CON-001,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-09-3,TLX-OUT-001,TLX-CON-001,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-10-1,TLX-OUT-001,TLX-CON-001,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-10-2,TLX-OUT-001,TLX-CON-001,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-10-3,TLX-OUT-001,TLX-CON-001,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-11-1,TLX-OUT-001,TLX-CON-001,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-11-2,TLX-OUT-001,TLX-CON-001,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 001-2026-11-3,TLX-OUT-001,TLX-CON-001,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-06-1,TLX-OUT-002,TLX-CON-002,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-06-2,TLX-OUT-002,TLX-CON-002,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-06-3,TLX-OUT-002,TLX-CON-002,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-07-1,TLX-OUT-002,TLX-CON-002,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-07-2,TLX-OUT-002,TLX-CON-002,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-07-3,TLX-OUT-002,TLX-CON-002,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-08-1,TLX-OUT-002,TLX-CON-002,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-08-2,TLX-OUT-002,TLX-CON-002,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-08-3,TLX-OUT-002,TLX-CON-002,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-09-1,TLX-OUT-002,TLX-CON-002,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-09-2,TLX-OUT-002,TLX-CON-002,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-09-3,TLX-OUT-002,TLX-CON-002,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-10-1,TLX-OUT-002,TLX-CON-002,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-10-2,TLX-OUT-002,TLX-CON-002,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-10-3,TLX-OUT-002,TLX-CON-002,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-11-1,TLX-OUT-002,TLX-CON-002,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-11-2,TLX-OUT-002,TLX-CON-002,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 002-2026-11-3,TLX-OUT-002,TLX-CON-002,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-06-1,TLX-OUT-003,TLX-CON-003,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-06-2,TLX-OUT-003,TLX-CON-003,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-06-3,TLX-OUT-003,TLX-CON-003,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-07-1,TLX-OUT-003,TLX-CON-003,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-07-2,TLX-OUT-003,TLX-CON-003,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-07-3,TLX-OUT-003,TLX-CON-003,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-08-1,TLX-OUT-003,TLX-CON-003,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-08-2,TLX-OUT-003,TLX-CON-003,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-08-3,TLX-OUT-003,TLX-CON-003,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-09-1,TLX-OUT-003,TLX-CON-003,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-09-2,TLX-OUT-003,TLX-CON-003,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-09-3,TLX-OUT-003,TLX-CON-003,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-10-1,TLX-OUT-003,TLX-CON-003,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-10-2,TLX-OUT-003,TLX-CON-003,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-10-3,TLX-OUT-003,TLX-CON-003,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-11-1,TLX-OUT-003,TLX-CON-003,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-11-2,TLX-OUT-003,TLX-CON-003,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 003-2026-11-3,TLX-OUT-003,TLX-CON-003,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-06-1,TLX-OUT-004,TLX-CON-004,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-06-2,TLX-OUT-004,TLX-CON-004,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-06-3,TLX-OUT-004,TLX-CON-004,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-07-1,TLX-OUT-004,TLX-CON-004,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-07-2,TLX-OUT-004,TLX-CON-004,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-07-3,TLX-OUT-004,TLX-CON-004,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-08-1,TLX-OUT-004,TLX-CON-004,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-08-2,TLX-OUT-004,TLX-CON-004,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-08-3,TLX-OUT-004,TLX-CON-004,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-09-1,TLX-OUT-004,TLX-CON-004,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-09-2,TLX-OUT-004,TLX-CON-004,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-09-3,TLX-OUT-004,TLX-CON-004,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-10-1,TLX-OUT-004,TLX-CON-004,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-10-2,TLX-OUT-004,TLX-CON-004,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-10-3,TLX-OUT-004,TLX-CON-004,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-11-1,TLX-OUT-004,TLX-CON-004,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-11-2,TLX-OUT-004,TLX-CON-004,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 004-2026-11-3,TLX-OUT-004,TLX-CON-004,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-06-1,TLX-OUT-005,TLX-CON-005,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-06-2,TLX-OUT-005,TLX-CON-005,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-06-3,TLX-OUT-005,TLX-CON-005,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-07-1,TLX-OUT-005,TLX-CON-005,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-07-2,TLX-OUT-005,TLX-CON-005,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-07-3,TLX-OUT-005,TLX-CON-005,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-08-1,TLX-OUT-005,TLX-CON-005,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-08-2,TLX-OUT-005,TLX-CON-005,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-08-3,TLX-OUT-005,TLX-CON-005,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-09-1,TLX-OUT-005,TLX-CON-005,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-09-2,TLX-OUT-005,TLX-CON-005,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-09-3,TLX-OUT-005,TLX-CON-005,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-10-1,TLX-OUT-005,TLX-CON-005,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-10-2,TLX-OUT-005,TLX-CON-005,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-10-3,TLX-OUT-005,TLX-CON-005,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-11-1,TLX-OUT-005,TLX-CON-005,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-11-2,TLX-OUT-005,TLX-CON-005,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 005-2026-11-3,TLX-OUT-005,TLX-CON-005,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-06-1,TLX-OUT-006,TLX-CON-006,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-06-2,TLX-OUT-006,TLX-CON-006,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-06-3,TLX-OUT-006,TLX-CON-006,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-07-1,TLX-OUT-006,TLX-CON-006,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-07-2,TLX-OUT-006,TLX-CON-006,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-07-3,TLX-OUT-006,TLX-CON-006,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-08-1,TLX-OUT-006,TLX-CON-006,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-08-2,TLX-OUT-006,TLX-CON-006,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-08-3,TLX-OUT-006,TLX-CON-006,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-09-1,TLX-OUT-006,TLX-CON-006,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-09-2,TLX-OUT-006,TLX-CON-006,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-09-3,TLX-OUT-006,TLX-CON-006,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-10-1,TLX-OUT-006,TLX-CON-006,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-10-2,TLX-OUT-006,TLX-CON-006,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-10-3,TLX-OUT-006,TLX-CON-006,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-11-1,TLX-OUT-006,TLX-CON-006,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-11-2,TLX-OUT-006,TLX-CON-006,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 006-2026-11-3,TLX-OUT-006,TLX-CON-006,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-06-1,TLX-OUT-007,TLX-CON-007,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-06-2,TLX-OUT-007,TLX-CON-007,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-06-3,TLX-OUT-007,TLX-CON-007,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-07-1,TLX-OUT-007,TLX-CON-007,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-07-2,TLX-OUT-007,TLX-CON-007,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-07-3,TLX-OUT-007,TLX-CON-007,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-08-1,TLX-OUT-007,TLX-CON-007,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-08-2,TLX-OUT-007,TLX-CON-007,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-08-3,TLX-OUT-007,TLX-CON-007,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-09-1,TLX-OUT-007,TLX-CON-007,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-09-2,TLX-OUT-007,TLX-CON-007,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-09-3,TLX-OUT-007,TLX-CON-007,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-10-1,TLX-OUT-007,TLX-CON-007,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-10-2,TLX-OUT-007,TLX-CON-007,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-10-3,TLX-OUT-007,TLX-CON-007,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-11-1,TLX-OUT-007,TLX-CON-007,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-11-2,TLX-OUT-007,TLX-CON-007,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 007-2026-11-3,TLX-OUT-007,TLX-CON-007,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-06-1,TLX-OUT-008,TLX-CON-008,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-06-2,TLX-OUT-008,TLX-CON-008,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-06-3,TLX-OUT-008,TLX-CON-008,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-07-1,TLX-OUT-008,TLX-CON-008,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-07-2,TLX-OUT-008,TLX-CON-008,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-07-3,TLX-OUT-008,TLX-CON-008,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-08-1,TLX-OUT-008,TLX-CON-008,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-08-2,TLX-OUT-008,TLX-CON-008,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-08-3,TLX-OUT-008,TLX-CON-008,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-09-1,TLX-OUT-008,TLX-CON-008,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-09-2,TLX-OUT-008,TLX-CON-008,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-09-3,TLX-OUT-008,TLX-CON-008,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-10-1,TLX-OUT-008,TLX-CON-008,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-10-2,TLX-OUT-008,TLX-CON-008,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-10-3,TLX-OUT-008,TLX-CON-008,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-11-1,TLX-OUT-008,TLX-CON-008,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-11-2,TLX-OUT-008,TLX-CON-008,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 008-2026-11-3,TLX-OUT-008,TLX-CON-008,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-06-1,TLX-OUT-009,TLX-CON-009,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-06-2,TLX-OUT-009,TLX-CON-009,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-06-3,TLX-OUT-009,TLX-CON-009,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-07-1,TLX-OUT-009,TLX-CON-009,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-07-2,TLX-OUT-009,TLX-CON-009,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-07-3,TLX-OUT-009,TLX-CON-009,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-08-1,TLX-OUT-009,TLX-CON-009,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-08-2,TLX-OUT-009,TLX-CON-009,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-08-3,TLX-OUT-009,TLX-CON-009,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-09-1,TLX-OUT-009,TLX-CON-009,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-09-2,TLX-OUT-009,TLX-CON-009,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-09-3,TLX-OUT-009,TLX-CON-009,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-10-1,TLX-OUT-009,TLX-CON-009,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-10-2,TLX-OUT-009,TLX-CON-009,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-10-3,TLX-OUT-009,TLX-CON-009,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-11-1,TLX-OUT-009,TLX-CON-009,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-11-2,TLX-OUT-009,TLX-CON-009,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 009-2026-11-3,TLX-OUT-009,TLX-CON-009,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-06-1,TLX-OUT-010,TLX-CON-010,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-06-2,TLX-OUT-010,TLX-CON-010,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-06-3,TLX-OUT-010,TLX-CON-010,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-07-1,TLX-OUT-010,TLX-CON-010,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-07-2,TLX-OUT-010,TLX-CON-010,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-07-3,TLX-OUT-010,TLX-CON-010,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-08-1,TLX-OUT-010,TLX-CON-010,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-08-2,TLX-OUT-010,TLX-CON-010,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-08-3,TLX-OUT-010,TLX-CON-010,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-09-1,TLX-OUT-010,TLX-CON-010,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-09-2,TLX-OUT-010,TLX-CON-010,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-09-3,TLX-OUT-010,TLX-CON-010,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-10-1,TLX-OUT-010,TLX-CON-010,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-10-2,TLX-OUT-010,TLX-CON-010,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-10-3,TLX-OUT-010,TLX-CON-010,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-11-1,TLX-OUT-010,TLX-CON-010,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-11-2,TLX-OUT-010,TLX-CON-010,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 010-2026-11-3,TLX-OUT-010,TLX-CON-010,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-06-1,TLX-OUT-011,TLX-CON-011,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-06-2,TLX-OUT-011,TLX-CON-011,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-06-3,TLX-OUT-011,TLX-CON-011,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-07-1,TLX-OUT-011,TLX-CON-011,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-07-2,TLX-OUT-011,TLX-CON-011,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-07-3,TLX-OUT-011,TLX-CON-011,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-08-1,TLX-OUT-011,TLX-CON-011,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-08-2,TLX-OUT-011,TLX-CON-011,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-08-3,TLX-OUT-011,TLX-CON-011,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-09-1,TLX-OUT-011,TLX-CON-011,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-09-2,TLX-OUT-011,TLX-CON-011,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-09-3,TLX-OUT-011,TLX-CON-011,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-10-1,TLX-OUT-011,TLX-CON-011,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-10-2,TLX-OUT-011,TLX-CON-011,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-10-3,TLX-OUT-011,TLX-CON-011,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-11-1,TLX-OUT-011,TLX-CON-011,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-11-2,TLX-OUT-011,TLX-CON-011,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 011-2026-11-3,TLX-OUT-011,TLX-CON-011,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-06-1,TLX-OUT-012,TLX-CON-012,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-06-2,TLX-OUT-012,TLX-CON-012,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-06-3,TLX-OUT-012,TLX-CON-012,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-07-1,TLX-OUT-012,TLX-CON-012,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-07-2,TLX-OUT-012,TLX-CON-012,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-07-3,TLX-OUT-012,TLX-CON-012,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-08-1,TLX-OUT-012,TLX-CON-012,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-08-2,TLX-OUT-012,TLX-CON-012,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-08-3,TLX-OUT-012,TLX-CON-012,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-09-1,TLX-OUT-012,TLX-CON-012,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-09-2,TLX-OUT-012,TLX-CON-012,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-09-3,TLX-OUT-012,TLX-CON-012,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-10-1,TLX-OUT-012,TLX-CON-012,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-10-2,TLX-OUT-012,TLX-CON-012,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-10-3,TLX-OUT-012,TLX-CON-012,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-11-1,TLX-OUT-012,TLX-CON-012,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-11-2,TLX-OUT-012,TLX-CON-012,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 012-2026-11-3,TLX-OUT-012,TLX-CON-012,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-06-1,TLX-OUT-013,TLX-CON-013,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-06-2,TLX-OUT-013,TLX-CON-013,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-06-3,TLX-OUT-013,TLX-CON-013,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-07-1,TLX-OUT-013,TLX-CON-013,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-07-2,TLX-OUT-013,TLX-CON-013,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-07-3,TLX-OUT-013,TLX-CON-013,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-08-1,TLX-OUT-013,TLX-CON-013,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-08-2,TLX-OUT-013,TLX-CON-013,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-08-3,TLX-OUT-013,TLX-CON-013,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-09-1,TLX-OUT-013,TLX-CON-013,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-09-2,TLX-OUT-013,TLX-CON-013,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-09-3,TLX-OUT-013,TLX-CON-013,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-10-1,TLX-OUT-013,TLX-CON-013,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-10-2,TLX-OUT-013,TLX-CON-013,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-10-3,TLX-OUT-013,TLX-CON-013,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-11-1,TLX-OUT-013,TLX-CON-013,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-11-2,TLX-OUT-013,TLX-CON-013,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 013-2026-11-3,TLX-OUT-013,TLX-CON-013,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-06-1,TLX-OUT-014,TLX-CON-014,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-06-2,TLX-OUT-014,TLX-CON-014,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-06-3,TLX-OUT-014,TLX-CON-014,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-07-1,TLX-OUT-014,TLX-CON-014,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-07-2,TLX-OUT-014,TLX-CON-014,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-07-3,TLX-OUT-014,TLX-CON-014,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-08-1,TLX-OUT-014,TLX-CON-014,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-08-2,TLX-OUT-014,TLX-CON-014,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-08-3,TLX-OUT-014,TLX-CON-014,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-09-1,TLX-OUT-014,TLX-CON-014,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-09-2,TLX-OUT-014,TLX-CON-014,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-09-3,TLX-OUT-014,TLX-CON-014,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-10-1,TLX-OUT-014,TLX-CON-014,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-10-2,TLX-OUT-014,TLX-CON-014,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-10-3,TLX-OUT-014,TLX-CON-014,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-11-1,TLX-OUT-014,TLX-CON-014,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-11-2,TLX-OUT-014,TLX-CON-014,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 014-2026-11-3,TLX-OUT-014,TLX-CON-014,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-06-1,TLX-OUT-015,TLX-CON-015,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-06-2,TLX-OUT-015,TLX-CON-015,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-06-3,TLX-OUT-015,TLX-CON-015,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-07-1,TLX-OUT-015,TLX-CON-015,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-07-2,TLX-OUT-015,TLX-CON-015,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-07-3,TLX-OUT-015,TLX-CON-015,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-08-1,TLX-OUT-015,TLX-CON-015,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-08-2,TLX-OUT-015,TLX-CON-015,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-08-3,TLX-OUT-015,TLX-CON-015,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-09-1,TLX-OUT-015,TLX-CON-015,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-09-2,TLX-OUT-015,TLX-CON-015,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-09-3,TLX-OUT-015,TLX-CON-015,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-10-1,TLX-OUT-015,TLX-CON-015,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-10-2,TLX-OUT-015,TLX-CON-015,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-10-3,TLX-OUT-015,TLX-CON-015,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-11-1,TLX-OUT-015,TLX-CON-015,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-11-2,TLX-OUT-015,TLX-CON-015,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 015-2026-11-3,TLX-OUT-015,TLX-CON-015,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-06-1,TLX-OUT-016,TLX-CON-016,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-06-2,TLX-OUT-016,TLX-CON-016,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-06-3,TLX-OUT-016,TLX-CON-016,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-07-1,TLX-OUT-016,TLX-CON-016,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-07-2,TLX-OUT-016,TLX-CON-016,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-07-3,TLX-OUT-016,TLX-CON-016,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-08-1,TLX-OUT-016,TLX-CON-016,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-08-2,TLX-OUT-016,TLX-CON-016,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-08-3,TLX-OUT-016,TLX-CON-016,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-09-1,TLX-OUT-016,TLX-CON-016,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-09-2,TLX-OUT-016,TLX-CON-016,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-09-3,TLX-OUT-016,TLX-CON-016,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-10-1,TLX-OUT-016,TLX-CON-016,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-10-2,TLX-OUT-016,TLX-CON-016,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-10-3,TLX-OUT-016,TLX-CON-016,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-11-1,TLX-OUT-016,TLX-CON-016,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-11-2,TLX-OUT-016,TLX-CON-016,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 016-2026-11-3,TLX-OUT-016,TLX-CON-016,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-06-1,TLX-OUT-017,TLX-CON-017,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-06-2,TLX-OUT-017,TLX-CON-017,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-06-3,TLX-OUT-017,TLX-CON-017,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-07-1,TLX-OUT-017,TLX-CON-017,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-07-2,TLX-OUT-017,TLX-CON-017,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-07-3,TLX-OUT-017,TLX-CON-017,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-08-1,TLX-OUT-017,TLX-CON-017,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-08-2,TLX-OUT-017,TLX-CON-017,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-08-3,TLX-OUT-017,TLX-CON-017,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-09-1,TLX-OUT-017,TLX-CON-017,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-09-2,TLX-OUT-017,TLX-CON-017,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-09-3,TLX-OUT-017,TLX-CON-017,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-10-1,TLX-OUT-017,TLX-CON-017,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-10-2,TLX-OUT-017,TLX-CON-017,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-10-3,TLX-OUT-017,TLX-CON-017,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-11-1,TLX-OUT-017,TLX-CON-017,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-11-2,TLX-OUT-017,TLX-CON-017,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 017-2026-11-3,TLX-OUT-017,TLX-CON-017,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-06-1,TLX-OUT-018,TLX-CON-018,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-06-2,TLX-OUT-018,TLX-CON-018,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-06-3,TLX-OUT-018,TLX-CON-018,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-07-1,TLX-OUT-018,TLX-CON-018,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-07-2,TLX-OUT-018,TLX-CON-018,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-07-3,TLX-OUT-018,TLX-CON-018,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-08-1,TLX-OUT-018,TLX-CON-018,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-08-2,TLX-OUT-018,TLX-CON-018,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-08-3,TLX-OUT-018,TLX-CON-018,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-09-1,TLX-OUT-018,TLX-CON-018,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-09-2,TLX-OUT-018,TLX-CON-018,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-09-3,TLX-OUT-018,TLX-CON-018,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-10-1,TLX-OUT-018,TLX-CON-018,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-10-2,TLX-OUT-018,TLX-CON-018,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-10-3,TLX-OUT-018,TLX-CON-018,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-11-1,TLX-OUT-018,TLX-CON-018,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-11-2,TLX-OUT-018,TLX-CON-018,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 018-2026-11-3,TLX-OUT-018,TLX-CON-018,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,REP
+TradeLink Analytics - Outlet Visit 019-2026-06-1,TLX-OUT-019,TLX-CON-019,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-06-2,TLX-OUT-019,TLX-CON-019,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-06-3,TLX-OUT-019,TLX-CON-019,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-07-1,TLX-OUT-019,TLX-CON-019,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-07-2,TLX-OUT-019,TLX-CON-019,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-07-3,TLX-OUT-019,TLX-CON-019,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-08-1,TLX-OUT-019,TLX-CON-019,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-08-2,TLX-OUT-019,TLX-CON-019,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-08-3,TLX-OUT-019,TLX-CON-019,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-09-1,TLX-OUT-019,TLX-CON-019,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-09-2,TLX-OUT-019,TLX-CON-019,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-09-3,TLX-OUT-019,TLX-CON-019,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-10-1,TLX-OUT-019,TLX-CON-019,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-10-2,TLX-OUT-019,TLX-CON-019,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-10-3,TLX-OUT-019,TLX-CON-019,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-11-1,TLX-OUT-019,TLX-CON-019,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-11-2,TLX-OUT-019,TLX-CON-019,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 019-2026-11-3,TLX-OUT-019,TLX-CON-019,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; strong profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-06-1,TLX-OUT-020,TLX-CON-020,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-06-2,TLX-OUT-020,TLX-CON-020,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-06-3,TLX-OUT-020,TLX-CON-020,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-07-1,TLX-OUT-020,TLX-CON-020,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-07-2,TLX-OUT-020,TLX-CON-020,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-07-3,TLX-OUT-020,TLX-CON-020,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-08-1,TLX-OUT-020,TLX-CON-020,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-08-2,TLX-OUT-020,TLX-CON-020,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-08-3,TLX-OUT-020,TLX-CON-020,2026-08-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-09-1,TLX-OUT-020,TLX-CON-020,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-09-2,TLX-OUT-020,TLX-CON-020,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-09-3,TLX-OUT-020,TLX-CON-020,2026-09-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-10-1,TLX-OUT-020,TLX-CON-020,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-10-2,TLX-OUT-020,TLX-CON-020,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-10-3,TLX-OUT-020,TLX-CON-020,2026-10-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-11-1,TLX-OUT-020,TLX-CON-020,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-11-2,TLX-OUT-020,TLX-CON-020,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 020-2026-11-3,TLX-OUT-020,TLX-CON-020,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; stable profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-06-1,TLX-OUT-021,TLX-CON-021,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-06-2,TLX-OUT-021,TLX-CON-021,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-06-3,TLX-OUT-021,TLX-CON-021,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-07-1,TLX-OUT-021,TLX-CON-021,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-07-2,TLX-OUT-021,TLX-CON-021,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-07-3,TLX-OUT-021,TLX-CON-021,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-08-1,TLX-OUT-021,TLX-CON-021,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-08-2,TLX-OUT-021,TLX-CON-021,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-08-3,TLX-OUT-021,TLX-CON-021,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-09-1,TLX-OUT-021,TLX-CON-021,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-09-2,TLX-OUT-021,TLX-CON-021,2026-09-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-09-3,TLX-OUT-021,TLX-CON-021,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-10-1,TLX-OUT-021,TLX-CON-021,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-10-2,TLX-OUT-021,TLX-CON-021,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-10-3,TLX-OUT-021,TLX-CON-021,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-11-1,TLX-OUT-021,TLX-CON-021,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-11-2,TLX-OUT-021,TLX-CON-021,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 021-2026-11-3,TLX-OUT-021,TLX-CON-021,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; watch profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-06-1,TLX-OUT-022,TLX-CON-022,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-06-2,TLX-OUT-022,TLX-CON-022,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-06-3,TLX-OUT-022,TLX-CON-022,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-07-1,TLX-OUT-022,TLX-CON-022,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-07-2,TLX-OUT-022,TLX-CON-022,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-07-3,TLX-OUT-022,TLX-CON-022,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-08-1,TLX-OUT-022,TLX-CON-022,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-08-2,TLX-OUT-022,TLX-CON-022,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-08-3,TLX-OUT-022,TLX-CON-022,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-09-1,TLX-OUT-022,TLX-CON-022,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-09-2,TLX-OUT-022,TLX-CON-022,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-09-3,TLX-OUT-022,TLX-CON-022,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-10-1,TLX-OUT-022,TLX-CON-022,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-10-2,TLX-OUT-022,TLX-CON-022,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-10-3,TLX-OUT-022,TLX-CON-022,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-11-1,TLX-OUT-022,TLX-CON-022,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-11-2,TLX-OUT-022,TLX-CON-022,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 022-2026-11-3,TLX-OUT-022,TLX-CON-022,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; high profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-06-1,TLX-OUT-023,TLX-CON-023,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-06-2,TLX-OUT-023,TLX-CON-023,2026-06-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-06-3,TLX-OUT-023,TLX-CON-023,2026-06-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-07-1,TLX-OUT-023,TLX-CON-023,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-07-2,TLX-OUT-023,TLX-CON-023,2026-07-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-07-3,TLX-OUT-023,TLX-CON-023,2026-07-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-08-1,TLX-OUT-023,TLX-CON-023,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-08-2,TLX-OUT-023,TLX-CON-023,2026-08-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-08-3,TLX-OUT-023,TLX-CON-023,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-09-1,TLX-OUT-023,TLX-CON-023,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-09-2,TLX-OUT-023,TLX-CON-023,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-09-3,TLX-OUT-023,TLX-CON-023,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-10-1,TLX-OUT-023,TLX-CON-023,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-10-2,TLX-OUT-023,TLX-CON-023,2026-10-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-10-3,TLX-OUT-023,TLX-CON-023,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-11-1,TLX-OUT-023,TLX-CON-023,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-11-2,TLX-OUT-023,TLX-CON-023,2026-11-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 023-2026-11-3,TLX-OUT-023,TLX-CON-023,2026-11-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; critical profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-06-1,TLX-OUT-024,TLX-CON-024,2026-06-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-06-2,TLX-OUT-024,TLX-CON-024,2026-06-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-06-3,TLX-OUT-024,TLX-CON-024,2026-06-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-06 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-07-1,TLX-OUT-024,TLX-CON-024,2026-07-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-07-2,TLX-OUT-024,TLX-CON-024,2026-07-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-07-3,TLX-OUT-024,TLX-CON-024,2026-07-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-07 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-08-1,TLX-OUT-024,TLX-CON-024,2026-08-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-08-2,TLX-OUT-024,TLX-CON-024,2026-08-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-08-3,TLX-OUT-024,TLX-CON-024,2026-08-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-08 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-09-1,TLX-OUT-024,TLX-CON-024,2026-09-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-09-2,TLX-OUT-024,TLX-CON-024,2026-09-15,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-09-3,TLX-OUT-024,TLX-CON-024,2026-09-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-09 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-10-1,TLX-OUT-024,TLX-CON-024,2026-10-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-10-2,TLX-OUT-024,TLX-CON-024,2026-10-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-10-3,TLX-OUT-024,TLX-CON-024,2026-10-25,Not Started,Normal,Outlet Visit,Manual,Synthetic 2026-10 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-11-1,TLX-OUT-024,TLX-CON-024,2026-11-05,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-11-2,TLX-OUT-024,TLX-CON-024,2026-11-15,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,MGR
+TradeLink Analytics - Outlet Visit 024-2026-11-3,TLX-OUT-024,TLX-CON-024,2026-11-25,Completed,Normal,Outlet Visit,Manual,Synthetic 2026-11 field visit; variable profile.,MGR

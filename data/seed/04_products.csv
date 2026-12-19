@@ -1,0 +1,7 @@
+External_Product_ID__c,Name,ProductCode,Family,IsActive,Unit_Cost__c,Unit_of_Measure__c
+PRO-001,Full Cream Milk 1L,MILK-001,Dairy,true,0.5,Piece
+PRO-002,Skimmed Milk 1L,MILK-002,Dairy,true,0.55,Piece
+PRO-003,Mango Juice 1L,JUICE-001,Beverages,true,0.7,Piece
+PRO-004,Strawberry Yogurt,YOG-001,Dairy,true,0.3,Piece
+PRO-005,Potato Chips,SNACK-001,Snacks,true,0.2,Piece
+PRO-006,Tomato Paste,FOOD-001,Packaged Foods,true,0.4,Piece

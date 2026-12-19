@@ -1,0 +1,11 @@
+External_Contact_ID__c,FirstName,LastName,AccountKey,OutletKey,Title,Email
+CON-001,Nour,Demo,RET-001,OUT-001,Branch Manager,tradelink1@example.com
+CON-002,Omar,Demo,RET-001,OUT-002,Branch Manager,tradelink2@example.com
+CON-003,Mona,Demo,RET-002,OUT-003,Branch Manager,tradelink3@example.com
+CON-004,Karim,Demo,RET-002,OUT-004,Branch Manager,tradelink4@example.com
+CON-005,Salma,Demo,RET-003,OUT-005,Branch Manager,tradelink5@example.com
+CON-006,Ali,Demo,RET-003,OUT-006,Branch Manager,tradelink6@example.com
+CON-007,Dina,Demo,RET-004,OUT-007,Branch Manager,tradelink7@example.com
+CON-008,Hassan,Demo,RET-004,OUT-008,Branch Manager,tradelink8@example.com
+CON-009,Sara,Demo,DIST-001,,Purchasing Manager,tradelink9@example.com
+CON-010,Youssef,Demo,DIR-001,,Purchasing Manager,tradelink10@example.com

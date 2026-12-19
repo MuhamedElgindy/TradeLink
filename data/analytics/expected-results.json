@@ -1,0 +1,185 @@
+{
+  "counts": {
+    "01_accounts.csv": 8,
+    "02_retail_outlets.csv": 24,
+    "03_contacts.csv": 24,
+    "07_orders.csv": 288,
+    "08_order_items.csv": 576,
+    "09_cases.csv": 80,
+    "10_tasks.csv": 432,
+    "11_outlet_performance.csv": 144,
+    "04_products.csv": 6,
+    "05_pricebooks.csv": 2,
+    "06_pricebook_entries.csv": 18
+  },
+  "latest": [
+    {
+      "outlet": "TLX-OUT-001",
+      "region": "Canal",
+      "score": 4.15,
+      "band": "Low",
+      "gap": 0
+    },
+    {
+      "outlet": "TLX-OUT-002",
+      "region": "Canal",
+      "score": 18.93,
+      "band": "Low",
+      "gap": 1624.68
+    },
+    {
+      "outlet": "TLX-OUT-003",
+      "region": "Canal",
+      "score": 37.87,
+      "band": "Medium",
+      "gap": 2264.48
+    },
+    {
+      "outlet": "TLX-OUT-004",
+      "region": "Canal",
+      "score": 69.61,
+      "band": "High",
+      "gap": 4845.44
+    },
+    {
+      "outlet": "TLX-OUT-005",
+      "region": "Canal",
+      "score": 85.94,
+      "band": "Critical",
+      "gap": 6272.6
+    },
+    {
+      "outlet": "TLX-OUT-006",
+      "region": "Canal",
+      "score": 14.79,
+      "band": "Low",
+      "gap": 1171.76
+    },
+    {
+      "outlet": "TLX-OUT-007",
+      "region": "Greater Cairo",
+      "score": 3.29,
+      "band": "Low",
+      "gap": 0
+    },
+    {
+      "outlet": "TLX-OUT-008",
+      "region": "Greater Cairo",
+      "score": 11.21,
+      "band": "Low",
+      "gap": 854.64
+    },
+    {
+      "outlet": "TLX-OUT-009",
+      "region": "Greater Cairo",
+      "score": 37.26,
+      "band": "Medium",
+      "gap": 2554.64
+    },
+    {
+      "outlet": "TLX-OUT-010",
+      "region": "Greater Cairo",
+      "score": 69.59,
+      "band": "High",
+      "gap": 3992.08
+    },
+    {
+      "outlet": "TLX-OUT-011",
+      "region": "Greater Cairo",
+      "score": 90.13,
+      "band": "Critical",
+      "gap": 8400.84
+    },
+    {
+      "outlet": "TLX-OUT-012",
+      "region": "Greater Cairo",
+      "score": 14.81,
+      "band": "Low",
+      "gap": 1380.0
+    },
+    {
+      "outlet": "TLX-OUT-013",
+      "region": "Delta",
+      "score": 1.6,
+      "band": "Low",
+      "gap": 0
+    },
+    {
+      "outlet": "TLX-OUT-014",
+      "region": "Delta",
+      "score": 12.92,
+      "band": "Low",
+      "gap": 965.68
+    },
+    {
+      "outlet": "TLX-OUT-015",
+      "region": "Delta",
+      "score": 42.55,
+      "band": "Medium",
+      "gap": 2713.52
+    },
+    {
+      "outlet": "TLX-OUT-016",
+      "region": "Delta",
+      "score": 75.88,
+      "band": "Critical",
+      "gap": 5348.64
+    },
+    {
+      "outlet": "TLX-OUT-017",
+      "region": "Delta",
+      "score": 88.38,
+      "band": "Critical",
+      "gap": 6668.72
+    },
+    {
+      "outlet": "TLX-OUT-018",
+      "region": "Delta",
+      "score": 10.36,
+      "band": "Low",
+      "gap": 472.8
+    },
+    {
+      "outlet": "TLX-OUT-019",
+      "region": "Alexandria",
+      "score": 3.6,
+      "band": "Low",
+      "gap": 0
+    },
+    {
+      "outlet": "TLX-OUT-020",
+      "region": "Alexandria",
+      "score": 15.12,
+      "band": "Low",
+      "gap": 958.8
+    },
+    {
+      "outlet": "TLX-OUT-021",
+      "region": "Alexandria",
+      "score": 41.5,
+      "band": "Medium",
+      "gap": 2980.1
+    },
+    {
+      "outlet": "TLX-OUT-022",
+      "region": "Alexandria",
+      "score": 75.44,
+      "band": "Critical",
+      "gap": 4598.9
+    },
+    {
+      "outlet": "TLX-OUT-023",
+      "region": "Alexandria",
+      "score": 87.57,
+      "band": "Critical",
+      "gap": 7551.05
+    },
+    {
+      "outlet": "TLX-OUT-024",
+      "region": "Alexandria",
+      "score": 16.87,
+      "band": "Low",
+      "gap": 1858.2
+    }
+  ]
+}

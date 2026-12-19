@@ -1,0 +1,9 @@
+External_Outlet_ID__c,Name,RetailerKey,DistributorKey,Sales_Region__c,Outlet_Type__c,Address__c,Active__c
+OUT-001,El Nour Markets - Ismailia,RET-001,DIST-002,Canal,Supermarket,"Ismailia, Egypt",true
+OUT-002,El Nour Markets - Port Said,RET-001,DIST-002,Canal,Supermarket,"Port Said, Egypt",true
+OUT-003,Fresh Market - Cairo,RET-002,DIST-003,Cairo,Supermarket,"Cairo, Egypt",true
+OUT-004,Fresh Market - Giza,RET-002,DIST-003,Cairo,Supermarket,"Giza, Egypt",true
+OUT-005,Al Madina Markets - Zagazig,RET-003,DIST-001,Delta,Supermarket,"Zagazig, Egypt",true
+OUT-006,Al Madina Markets - Mansoura,RET-003,DIST-001,Delta,Supermarket,"Mansoura, Egypt",true
+OUT-007,Green Market - Alexandria,RET-004,,Alexandria,Supermarket,"Alexandria, Egypt",true
+OUT-008,Green Market - Borg El Arab,RET-004,,Alexandria,Supermarket,"Borg El Arab, Egypt",true

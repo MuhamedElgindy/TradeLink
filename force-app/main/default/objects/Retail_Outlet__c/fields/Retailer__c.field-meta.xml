@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retailer__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Reference to the retailer account associated with this outlet.</description>
+    <inlineHelpText>Select the Account that owns or operates this retail outlet.</inlineHelpText>
+    <label>Retailer</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Please select an Account of type Retailer.</errorMessage>
+        <filterItems>
+            <field>Account.Type</field>
+            <operation>equals</operation>
+            <value>Retailer</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Retail Outlets</relationshipLabel>
+    <relationshipName>Retail_Outlets</relationshipName>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,17 @@
+External_Order_Item_ID__c,OrderKey,BookKey,ProductKey,Quantity,UnitPrice,Delivered_Quantity__c
+OI-001-1,ORD-001,TradeLink Wholesale,PRO-001,100,0.72,75
+OI-001-2,ORD-001,TradeLink Wholesale,PRO-002,120,0.8,90
+OI-002-1,ORD-002,TradeLink Wholesale,PRO-002,100,0.8,75
+OI-002-2,ORD-002,TradeLink Wholesale,PRO-003,120,0.96,90
+OI-003-1,ORD-003,TradeLink Wholesale,PRO-003,100,0.96,75
+OI-003-2,ORD-003,TradeLink Wholesale,PRO-004,120,0.48,90
+OI-004-1,ORD-004,TradeLink Wholesale,PRO-004,100,0.48,75
+OI-004-2,ORD-004,TradeLink Wholesale,PRO-005,120,0.36,90
+OI-005-1,ORD-005,TradeLink Wholesale,PRO-005,100,0.36,100
+OI-005-2,ORD-005,TradeLink Wholesale,PRO-006,120,0.64,120
+OI-006-1,ORD-006,TradeLink Wholesale,PRO-006,100,0.64,100
+OI-006-2,ORD-006,TradeLink Wholesale,PRO-001,120,0.72,120
+OI-007-1,ORD-007,TradeLink Retail,PRO-001,100,0.9,100
+OI-007-2,ORD-007,TradeLink Retail,PRO-002,120,1,120
+OI-008-1,ORD-008,TradeLink Retail,PRO-002,100,1,100
+OI-008-2,ORD-008,TradeLink Retail,PRO-003,120,1.2,120

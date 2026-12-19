@@ -1,0 +1,10 @@
+External_Account_ID__c,Name,Type,Sales_Region__c,BillingCity,BillingCountry
+DIST-001,Delta Distribution,Distributor,Delta,Zagazig,Egypt
+DIST-002,Canal Distribution,Distributor,Canal,Ismailia,Egypt
+DIST-003,Cairo Distribution,Distributor,Cairo,Cairo,Egypt
+RET-001,El Nour Markets,Retailer,Canal,Ismailia,Egypt
+RET-002,Fresh Market,Retailer,Cairo,Cairo,Egypt
+RET-003,Al Madina Markets,Retailer,Delta,Zagazig,Egypt
+RET-004,Green Market,Retailer,Alexandria,Alexandria,Egypt
+DIR-001,Horizon Hotels,Direct Customer,Cairo,Cairo,Egypt
+DIR-002,Sunrise Restaurants,Direct Customer,Alexandria,Alexandria,Egypt

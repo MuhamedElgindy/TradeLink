@@ -1,0 +1,7 @@
+Subject,OutletKey,ContactKey,ActivityDate,Status,Priority,Action_Type__c,Action_Source__c,Description
+TradeLink Pilot - Outlet Visit 001,OUT-001,CON-001,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit
+TradeLink Pilot - Outlet Visit 002,OUT-002,CON-002,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit
+TradeLink Pilot - Outlet Visit 003,OUT-003,CON-003,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit
+TradeLink Pilot - Outlet Visit 004,OUT-004,CON-004,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit
+TradeLink Pilot - Outlet Visit 005,OUT-005,CON-005,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit
+TradeLink Pilot - Outlet Visit 006,OUT-006,CON-006,2026-12-20,Not Started,Normal,Outlet Visit,Manual,Synthetic pilot visit

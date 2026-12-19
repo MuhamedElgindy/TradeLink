@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>TradeLink_Integration_Orders_to_Management</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Allow management to monitor orders synchronized from ERP.</description>
+        <label>TradeLink Integration Orders to Management</label>
+        <sharedTo>
+            <group>TradeLink_Management</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Integration</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Integration_Orders_to_Service</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>TradeLink Integration Orders to Service</label>
+        <sharedTo>
+            <group>TradeLink_Service_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Integration</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Orders_to_Integration</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>TradeLink Sales Orders to Integration</label>
+        <sharedTo>
+            <group>TradeLink_Integration</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Orders_to_Management</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Allow management to monitor sales-owned orders.</description>
+        <label>TradeLink Sales Orders to Management</label>
+        <sharedTo>
+            <group>TradeLink_Management</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Orders_to_Service</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Allow service team to view sales-owned orders.</description>
+        <label>TradeLink Sales Orders to Service</label>
+        <sharedTo>
+            <group>TradeLink_Service_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

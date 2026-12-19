@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Delivered_Quantity</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Ordered_Quantity__c)),
+    NOT(ISBLANK(Delivered_Quantity__c)),
+    Delivered_Quantity__c &gt; Ordered_Quantity__c
+)</errorConditionFormula>
+    <errorDisplayField>Delivered_Quantity__c</errorDisplayField>
+    <errorMessage>Delivered Quantity cannot exceed Ordered Quantity.</errorMessage>
+</ValidationRule>

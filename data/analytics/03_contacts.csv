@@ -1,0 +1,25 @@
+External_Contact_ID__c,FirstName,LastName,AccountKey,OutletKey,Title,Email,OwnerKey
+TLX-CON-001,Branch01,Demo,TLX-RET-001,TLX-OUT-001,Branch Manager,tlx.branch01@example.com,REP
+TLX-CON-002,Branch02,Demo,TLX-RET-001,TLX-OUT-002,Branch Manager,tlx.branch02@example.com,REP
+TLX-CON-003,Branch03,Demo,TLX-RET-001,TLX-OUT-003,Branch Manager,tlx.branch03@example.com,REP
+TLX-CON-004,Branch04,Demo,TLX-RET-002,TLX-OUT-004,Branch Manager,tlx.branch04@example.com,REP
+TLX-CON-005,Branch05,Demo,TLX-RET-002,TLX-OUT-005,Branch Manager,tlx.branch05@example.com,REP
+TLX-CON-006,Branch06,Demo,TLX-RET-002,TLX-OUT-006,Branch Manager,tlx.branch06@example.com,REP
+TLX-CON-007,Branch07,Demo,TLX-RET-003,TLX-OUT-007,Branch Manager,tlx.branch07@example.com,REP
+TLX-CON-008,Branch08,Demo,TLX-RET-003,TLX-OUT-008,Branch Manager,tlx.branch08@example.com,REP
+TLX-CON-009,Branch09,Demo,TLX-RET-003,TLX-OUT-009,Branch Manager,tlx.branch09@example.com,REP
+TLX-CON-010,Branch10,Demo,TLX-RET-004,TLX-OUT-010,Branch Manager,tlx.branch10@example.com,REP
+TLX-CON-011,Branch11,Demo,TLX-RET-004,TLX-OUT-011,Branch Manager,tlx.branch11@example.com,REP
+TLX-CON-012,Branch12,Demo,TLX-RET-004,TLX-OUT-012,Branch Manager,tlx.branch12@example.com,REP
+TLX-CON-013,Branch13,Demo,TLX-RET-005,TLX-OUT-013,Branch Manager,tlx.branch13@example.com,REP
+TLX-CON-014,Branch14,Demo,TLX-RET-005,TLX-OUT-014,Branch Manager,tlx.branch14@example.com,REP
+TLX-CON-015,Branch15,Demo,TLX-RET-005,TLX-OUT-015,Branch Manager,tlx.branch15@example.com,REP
+TLX-CON-016,Branch16,Demo,TLX-RET-006,TLX-OUT-016,Branch Manager,tlx.branch16@example.com,REP
+TLX-CON-017,Branch17,Demo,TLX-RET-006,TLX-OUT-017,Branch Manager,tlx.branch17@example.com,REP
+TLX-CON-018,Branch18,Demo,TLX-RET-006,TLX-OUT-018,Branch Manager,tlx.branch18@example.com,REP
+TLX-CON-019,Branch19,Demo,TLX-RET-007,TLX-OUT-019,Branch Manager,tlx.branch19@example.com,MGR
+TLX-CON-020,Branch20,Demo,TLX-RET-007,TLX-OUT-020,Branch Manager,tlx.branch20@example.com,MGR
+TLX-CON-021,Branch21,Demo,TLX-RET-007,TLX-OUT-021,Branch Manager,tlx.branch21@example.com,MGR
+TLX-CON-022,Branch22,Demo,TLX-RET-008,TLX-OUT-022,Branch Manager,tlx.branch22@example.com,MGR
+TLX-CON-023,Branch23,Demo,TLX-RET-008,TLX-OUT-023,Branch Manager,tlx.branch23@example.com,MGR
+TLX-CON-024,Branch24,Demo,TLX-RET-008,TLX-OUT-024,Branch Manager,tlx.branch24@example.com,MGR

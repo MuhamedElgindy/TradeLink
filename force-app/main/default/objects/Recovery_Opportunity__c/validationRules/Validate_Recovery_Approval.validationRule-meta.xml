@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Recovery_Approval</fullName>
+    <active>true</active>
+    <description>Validates recovery approval authorization, status transition and required action information.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Recovery_Status__c, &quot;Approved&quot;),
+    OR(
+        ISNEW(),
+        ISCHANGED(Recovery_Status__c)
+    ),
+    OR(
+        ISNEW(),
+        NOT($Permission.TradeLink_Approve_Recovery),
+        NOT(ISPICKVAL(PRIORVALUE(Recovery_Status__c), &quot;Pending Approval&quot;)),
+        ISBLANK(Assigned_Sales_Rep__c),
+        ISBLANK(Action_Deadline__c),
+        NOT(ISBLANK(Approval_Date__c))
+    )
+)</errorConditionFormula>
+    <errorMessage>Only authorized users can approve a pending recovery opportunity once. Assign a sales representative and action deadline before approval.</errorMessage>
+</ValidationRule>

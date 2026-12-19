@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Outlet_Consistency</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Retail_Outlet__c)),
+    NOT(ISBLANK(Outlet_Performance__c)),
+    Retail_Outlet__c &lt;&gt;
+    Outlet_Performance__r.Retail_Outlet__c
+)</errorConditionFormula>
+    <errorDisplayField>Outlet_Performance__c</errorDisplayField>
+    <errorMessage>The selected Outlet Performance must belong to the selected Retail Outlet.</errorMessage>
+</ValidationRule>

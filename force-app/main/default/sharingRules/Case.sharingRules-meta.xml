@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>TradeLink_Integration_Cases_to_Management</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Allow management to monitor cases synchronized from external systems.</description>
+        <label>TradeLink Integration Cases to Management</label>
+        <sharedTo>
+            <group>TradeLink_Management</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Integration</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Integration_Cases_to_Service</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Allow service team to manage cases synchronized from external systems.</description>
+        <label>TradeLink Integration Cases to Service</label>
+        <sharedTo>
+            <group>TradeLink_Service_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Integration</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Cases_to_Integration</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Allow integration user to synchronize sales-owned cases.</description>
+        <label>TradeLink Sales Cases to Integration</label>
+        <sharedTo>
+            <group>TradeLink_Integration</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Cases_to_Service</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Allow service team to manage cases created by sales representatives.</description>
+        <label>TradeLink Sales Cases to Service</label>
+        <sharedTo>
+            <group>TradeLink_Service_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Service_Cases_to_Integration</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Allow integration user to synchronize service-owned cases.</description>
+        <label>TradeLink Service Cases to Integration</label>
+        <sharedTo>
+            <group>TradeLink_Integration</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Service_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

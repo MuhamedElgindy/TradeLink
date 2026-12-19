@@ -1,0 +1,19 @@
+BookKey,ProductKey,UnitPrice,IsActive
+STANDARD,PRO-001,0.9,true
+STANDARD,PRO-002,1,true
+STANDARD,PRO-003,1.2,true
+STANDARD,PRO-004,0.6,true
+STANDARD,PRO-005,0.45,true
+STANDARD,PRO-006,0.8,true
+TradeLink Wholesale,PRO-001,0.72,true
+TradeLink Wholesale,PRO-002,0.8,true
+TradeLink Wholesale,PRO-003,0.96,true
+TradeLink Wholesale,PRO-004,0.48,true
+TradeLink Wholesale,PRO-005,0.36,true
+TradeLink Wholesale,PRO-006,0.64,true
+TradeLink Retail,PRO-001,0.9,true
+TradeLink Retail,PRO-002,1,true
+TradeLink Retail,PRO-003,1.2,true
+TradeLink Retail,PRO-004,0.6,true
+TradeLink Retail,PRO-005,0.45,true
+TradeLink Retail,PRO-006,0.8,true

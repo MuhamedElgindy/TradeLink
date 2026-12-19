@@ -1,0 +1,26 @@
+﻿External_Outlet_ID__c,Name,RetailerKey,DistributorKey,Sales_Region__c,Outlet_Type__c,Address__c,Active__c,OwnerKey
+TLX-OUT-001,Canal Family Markets - Ismailia,TLX-RET-001,DIST-002,Canal,Supermarket,"Ismailia, Egypt",true,REP
+TLX-OUT-002,0 - Port Said,TLX-RET-001,DIST-002,Canal,Supermarket,"Port Said, Egypt",true,REP
+TLX-OUT-003,1 - Suez,TLX-RET-001,DIST-002,Canal,Supermarket,"Suez, Egypt",true,REP
+TLX-OUT-004,Blue Coast Stores - Ismailia,TLX-RET-002,DIST-002,Canal,Supermarket,"Ismailia, Egypt",true,REP
+TLX-OUT-005,3 - Port Said,TLX-RET-002,DIST-002,Canal,Supermarket,"Port Said, Egypt",true,REP
+TLX-OUT-006,5 - Suez,TLX-RET-002,DIST-002,Canal,Supermarket,"Suez, Egypt",true,REP
+TLX-OUT-007,Metro Basket Markets - Cairo,TLX-RET-003,DIST-003,Cairo,Supermarket,"Cairo, Egypt",true,REP
+TLX-OUT-008,0 - Giza,TLX-RET-003,DIST-003,Cairo,Supermarket,"Giza, Egypt",true,REP
+TLX-OUT-009,1 - New Cairo,TLX-RET-003,DIST-003,Cairo,Supermarket,"New Cairo, Egypt",true,REP
+TLX-OUT-010,Capital Fresh Stores - Cairo,TLX-RET-004,DIST-003,Cairo,Supermarket,"Cairo, Egypt",true,REP
+TLX-OUT-011,3 - Giza,TLX-RET-004,DIST-003,Cairo,Supermarket,"Giza, Egypt",true,REP
+TLX-OUT-012,5 - New Cairo,TLX-RET-004,DIST-003,Cairo,Supermarket,"New Cairo, Egypt",true,REP
+TLX-OUT-013,Delta Harvest Stores - Zagazig,TLX-RET-005,DIST-001,Delta,Supermarket,"Zagazig, Egypt",true,REP
+TLX-OUT-014,0 - Mansoura,TLX-RET-005,DIST-001,Delta,Supermarket,"Mansoura, Egypt",true,REP
+TLX-OUT-015,1 - Tanta,TLX-RET-005,DIST-001,Delta,Supermarket,"Tanta, Egypt",true,REP
+TLX-OUT-016,Nile Corner Markets - Zagazig,TLX-RET-006,DIST-001,Delta,Supermarket,"Zagazig, Egypt",true,REP
+TLX-OUT-017,3 - Mansoura,TLX-RET-006,DIST-001,Delta,Supermarket,"Mansoura, Egypt",true,REP
+TLX-OUT-018,5 - Tanta,TLX-RET-006,DIST-001,Delta,Supermarket,"Tanta, Egypt",true,REP
+TLX-OUT-019,Coastal Basket Markets - Alexandria,TLX-RET-007,,Alexandria,Supermarket,"Alexandria, Egypt",true,MGR
+TLX-OUT-020,0 - Borg El Arab,TLX-RET-007,,Alexandria,Supermarket,"Borg El Arab, Egypt",true,MGR
+TLX-OUT-021,1 - Agami,TLX-RET-007,,Alexandria,Supermarket,"Agami, Egypt",true,MGR
+TLX-OUT-022,Mediterranean Fresh Stores - Alexandria,TLX-RET-008,,Alexandria,Supermarket,"Alexandria, Egypt",true,MGR
+TLX-OUT-023,3 - Borg El Arab,TLX-RET-008,,Alexandria,Supermarket,"Borg El Arab, Egypt",true,MGR
+TLX-OUT-024,5 - Agami,TLX-RET-008,,Alexandria,Supermarket,"Agami, Egypt",true,MGR
+

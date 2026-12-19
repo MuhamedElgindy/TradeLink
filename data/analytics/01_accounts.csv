@@ -1,0 +1,10 @@
+﻿External_Account_ID__c,Name,Type,Sales_Region__c,BillingCity,BillingCountry,OwnerKey
+TLX-RET-001,Canal Family Markets,Retailer,Canal,Ismailia,Egypt,REP
+TLX-RET-002,Blue Coast Stores,Retailer,Canal,Ismailia,Egypt,REP
+TLX-RET-003,Metro Basket Markets,Retailer,Cairo,Cairo,Egypt,REP
+TLX-RET-004,Capital Fresh Stores,Retailer,Cairo,Cairo,Egypt,REP
+TLX-RET-005,Delta Harvest Stores,Retailer,Delta,Zagazig,Egypt,REP
+TLX-RET-006,Nile Corner Markets,Retailer,Delta,Zagazig,Egypt,REP
+TLX-RET-007,Coastal Basket Markets,Retailer,Alexandria,Alexandria,Egypt,MGR
+TLX-RET-008,Mediterranean Fresh Stores,Retailer,Alexandria,Alexandria,Egypt,MGR
+

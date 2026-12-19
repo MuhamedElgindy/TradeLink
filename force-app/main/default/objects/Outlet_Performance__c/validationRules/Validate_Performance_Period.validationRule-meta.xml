@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Performance_Period</fullName>
+    <active>true</active>
+    <errorConditionFormula>Period_End__c &lt; Period_Start__c</errorConditionFormula>
+    <errorDisplayField>Period_End__c</errorDisplayField>
+    <errorMessage>Period End must be on or after Period Start.</errorMessage>
+</ValidationRule>

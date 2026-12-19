@@ -1,0 +1,9 @@
+External_Order_ID__c,AccountKey,OutletKey,BookKey,EffectiveDate,Status,Sales_Channel__c,Fulfillment_Status__c
+ORD-001,DIST-002,OUT-001,TradeLink Wholesale,2026-11-11,Draft,Distributor,Partially Fulfilled
+ORD-002,DIST-002,OUT-002,TradeLink Wholesale,2026-11-12,Draft,Distributor,Partially Fulfilled
+ORD-003,DIST-003,OUT-003,TradeLink Wholesale,2026-11-13,Draft,Distributor,Partially Fulfilled
+ORD-004,DIST-003,OUT-004,TradeLink Wholesale,2026-11-14,Draft,Distributor,Partially Fulfilled
+ORD-005,DIST-001,OUT-005,TradeLink Wholesale,2026-11-15,Draft,Distributor,Fulfilled
+ORD-006,DIST-001,OUT-006,TradeLink Wholesale,2026-11-16,Draft,Distributor,Fulfilled
+ORD-007,RET-004,OUT-007,TradeLink Retail,2026-11-17,Draft,Retail,Fulfilled
+ORD-008,RET-004,OUT-008,TradeLink Retail,2026-11-18,Draft,Retail,Fulfilled

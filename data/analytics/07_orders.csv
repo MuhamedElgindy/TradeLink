@@ -1,0 +1,289 @@
+External_Order_ID__c,AccountKey,OutletKey,BookKey,EffectiveDate,Status,Sales_Channel__c,Fulfillment_Status__c,OwnerKey
+TLX-ORD-001-06-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-06-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-06-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-06-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-07-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-07-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-07-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-07-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-08-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-08-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-08-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-08-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-09-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-09-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-09-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-09-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-10-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-10-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-10-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-10-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-11-1,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-11-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-001-11-2,DIST-002,TLX-OUT-001,TradeLink Wholesale,2026-11-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-002-06-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-06-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-07-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-07-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-08-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-08-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-09-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-09-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-10-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-10-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-11-1,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-002-11-2,DIST-002,TLX-OUT-002,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-06-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-06-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-07-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-07-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-08-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-08-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-09-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-09-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-10-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-10-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-11-1,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-003-11-2,DIST-002,TLX-OUT-003,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-06-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-06-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-07-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-07-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-08-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-08-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-09-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-09-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-10-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-10-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-11-1,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-004-11-2,DIST-002,TLX-OUT-004,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-06-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-06-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-07-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-07-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-08-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-08-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-09-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-09-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-10-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-10-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-11-1,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-005-11-2,DIST-002,TLX-OUT-005,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-06-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-06-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-07-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-07-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-08-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-08-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-09-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-09-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-10-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-10-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-11-1,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-006-11-2,DIST-002,TLX-OUT-006,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-007-06-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-06-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-06-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-06-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-07-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-07-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-07-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-07-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-08-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-08-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-08-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-08-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-09-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-09-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-09-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-09-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-10-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-10-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-10-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-10-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-11-1,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-11-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-007-11-2,DIST-003,TLX-OUT-007,TradeLink Wholesale,2026-11-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-008-06-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-06-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-07-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-07-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-08-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-08-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-09-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-09-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-10-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-10-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-11-1,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-008-11-2,DIST-003,TLX-OUT-008,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-06-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-06-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-07-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-07-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-08-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-08-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-09-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-09-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-10-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-10-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-11-1,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-009-11-2,DIST-003,TLX-OUT-009,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-06-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-06-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-07-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-07-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-08-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-08-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-09-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-09-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-10-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-10-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-11-1,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-010-11-2,DIST-003,TLX-OUT-010,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-06-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-06-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-07-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-07-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-08-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-08-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-09-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-09-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-10-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-10-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-11-1,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-011-11-2,DIST-003,TLX-OUT-011,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-06-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-06-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-07-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-07-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-08-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-08-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-09-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-09-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-10-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-10-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-11-1,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-012-11-2,DIST-003,TLX-OUT-012,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-013-06-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-06-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-06-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-06-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-07-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-07-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-07-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-07-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-08-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-08-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-08-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-08-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-09-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-09-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-09-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-09-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-10-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-10-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-10-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-10-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-11-1,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-11-07,Draft,Distributor,Fulfilled,REP
+TLX-ORD-013-11-2,DIST-001,TLX-OUT-013,TradeLink Wholesale,2026-11-21,Draft,Distributor,Fulfilled,REP
+TLX-ORD-014-06-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-06-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-07-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-07-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-08-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-08-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-09-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-09-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-10-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-10-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-11-1,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-014-11-2,DIST-001,TLX-OUT-014,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-06-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-06-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-07-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-07-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-08-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-08-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-09-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-09-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-10-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-10-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-11-1,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-015-11-2,DIST-001,TLX-OUT-015,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-06-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-06-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-07-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-07-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-08-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-08-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-09-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-09-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-10-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-10-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-11-1,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-016-11-2,DIST-001,TLX-OUT-016,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-06-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-06-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-07-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-07-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-08-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-08-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-09-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-09-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-10-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-10-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-11-1,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-017-11-2,DIST-001,TLX-OUT-017,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-06-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-06-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-06-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-06-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-07-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-07-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-07-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-07-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-08-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-08-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-08-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-08-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-09-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-09-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-09-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-09-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-10-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-10-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-10-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-10-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-11-1,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-11-07,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-018-11-2,DIST-001,TLX-OUT-018,TradeLink Wholesale,2026-11-21,Draft,Distributor,Partially Fulfilled,REP
+TLX-ORD-019-06-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-06-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-06-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-06-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-07-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-07-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-07-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-07-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-08-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-08-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-08-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-08-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-09-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-09-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-09-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-09-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-10-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-10-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-10-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-10-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-11-1,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-11-07,Draft,Retail,Fulfilled,MGR
+TLX-ORD-019-11-2,TLX-RET-007,TLX-OUT-019,TradeLink Retail,2026-11-21,Draft,Retail,Fulfilled,MGR
+TLX-ORD-020-06-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-06-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-06-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-06-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-07-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-07-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-07-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-07-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-08-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-08-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-08-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-08-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-09-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-09-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-09-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-09-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-10-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-10-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-10-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-10-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-11-1,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-11-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-020-11-2,TLX-RET-007,TLX-OUT-020,TradeLink Retail,2026-11-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-06-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-06-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-06-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-06-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-07-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-07-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-07-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-07-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-08-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-08-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-08-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-08-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-09-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-09-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-09-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-09-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-10-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-10-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-10-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-10-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-11-1,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-11-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-021-11-2,TLX-RET-007,TLX-OUT-021,TradeLink Retail,2026-11-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-06-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-06-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-06-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-06-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-07-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-07-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-07-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-07-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-08-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-08-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-08-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-08-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-09-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-09-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-09-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-09-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-10-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-10-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-10-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-10-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-11-1,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-11-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-022-11-2,TLX-RET-008,TLX-OUT-022,TradeLink Retail,2026-11-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-06-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-06-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-06-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-06-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-07-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-07-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-07-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-07-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-08-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-08-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-08-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-08-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-09-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-09-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-09-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-09-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-10-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-10-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-10-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-10-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-11-1,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-11-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-023-11-2,TLX-RET-008,TLX-OUT-023,TradeLink Retail,2026-11-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-06-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-06-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-06-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-06-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-07-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-07-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-07-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-07-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-08-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-08-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-08-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-08-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-09-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-09-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-09-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-09-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-10-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-10-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-10-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-10-21,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-11-1,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-11-07,Draft,Retail,Partially Fulfilled,MGR
+TLX-ORD-024-11-2,TLX-RET-008,TLX-OUT-024,TradeLink Retail,2026-11-21,Draft,Retail,Partially Fulfilled,MGR

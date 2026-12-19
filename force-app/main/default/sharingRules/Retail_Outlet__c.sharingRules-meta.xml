@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Outlets_to_Integration</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Allow integration user to synchronize retail outlet data.</description>
+        <label>TradeLink Sales Outlets to Integration</label>
+        <sharedTo>
+            <group>TradeLink_Integration</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>TradeLink_Sales_Outlets_to_Service</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Allow service team to view retail outlets owned by the sales team.</description>
+        <label>TradeLink Sales Outlets to Service</label>
+        <sharedTo>
+            <group>TradeLink_Service_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>TradeLink_Sales_Team</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>
