@@ -62,21 +62,33 @@ The **TradeLink Commercial Control Tower** combines seven reports: Recovery Pipe
 
 **Deployed to the development org.** A read-only record-page component that brings outlet KPIs, risk assessment, recovery records, orders, open cases and tasks together. The Apex controller enforces sharing and user-mode field/object access. The existing recovery engine and approval flow are unchanged.
 
+### Scenario A — Outlet above sales target
+
 ![Retail Outlet 360 in Salesforce — Green Market, Borg El Arab](docs/screenshots/Retail_Outlet_360.webp)
 
-*Actual Salesforce Lightning App Builder preview using synthetic demo records. Open the image for the full-resolution details.*
+*Actual Lightning App Builder preview using synthetic demo records. No recovery assessment is visible for this outlet's latest period.*
 
-| Commercial indicator | Live demo value |
-| --- | ---: |
-| Latest completed period | Nov 1–30, 2026 |
-| Sales target | $15,000 |
-| Actual sales | $16,000 |
-| Sales target achievement | 106.7% |
-| Stockout rate | 1% |
-| Completed / planned visits | 8 / 8 |
-| Delivered / ordered units | 1,000 / 1,000 |
+### Scenario B — Critical risk and recovery action
 
-This outlet exceeded its sales target. No recovery assessment is visible for the latest period, so the risk and expected recovery amounts are shown as unavailable rather than invented values. Related records are scoped to the outlet and the viewer's access.
+![Retail Outlet 360 in Salesforce — El Nour Markets, Ismailia](docs/screenshots/Retail_Outlet_360_Critical.webp)
+
+*Actual Salesforce record page, using synthetic demo records. The latest assessment is Critical; the displayed recovery record RO-00001 has status Recovered. The original assessed risk remains visible as historical assessment data, not a new outstanding loss. Related order, case and follow-up task are visible.*
+
+| Commercial indicator | Green Market, Borg El Arab | El Nour Markets, Ismailia |
+| --- | ---: | ---: |
+| Latest completed period | Nov 1–30, 2026 | Nov 1–30, 2026 |
+| Sales target | $15,000 | $15,000 |
+| Actual sales | $16,000 | $6,500 |
+| Sales target achievement | 106.7% | 43.3% |
+| Assessed revenue at risk | Not visible | $8,500 |
+| Expected recovery | Not visible | $3,400 |
+| Stockout rate | 1% | 35% |
+| Completed / planned visits | 8 / 8 | 2 / 8 |
+| Delivered / ordered units | 1,000 / 1,000 | 600 / 1,000 |
+| Visible recovery assessment | None | Critical |
+| Recovery status | — | Recovered |
+
+The contrast demonstrates a single, record-aware component for both healthy commercial performance and historically underperforming outlets. Risk amounts are sourced from the assessment, not recalculated by the UI; missing or restricted data is not replaced with invented values. Open either screenshot for the full-resolution details.
 
 **Technical highlights:** record-aware LWC, cacheable Apex, explicit sharing and user-mode SOQL, least-privilege controller permission set, bounded related-record queries, responsive KPI cards, record navigation and manual refresh. The focused Apex validation passed all three tests; full role-based UAT remains pending.
 
